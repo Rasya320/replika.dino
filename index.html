@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Replika Dino — Lokal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+    <header>
+      <h1>REPLIKA DINO</h1>
+      <div class="hud">
+        <div class="hud-item">Score: <span id="score">0</span></div>
+        <div class="hud-item">High: <span id="highscore">0</span></div>
+        <div class="hud-item">Power: <span id="power">—</span></div>
+      </div>
+    </header>
+
+    <main>
+      <canvas id="canvas"></canvas>
+      <div id="controls">
+        <div class="keys">
+          <div><b>Spasi / ↑</b> = Lompat</div>
+          <div><b>↓</b> = Turun / Slide</div>
+          <div><b>E</b> = Ulang (saat Game Over)</div>
+          <div><b>P</b> = Pause</div>
+        </div>
+        <div class="extra">
+          <label><input type="checkbox" id="soundToggle" checked> Suara</label>
+          <button id="btnRestart">Restart</button>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <small>Dibuat lokal. Semua grafik digambar pakai Canvas.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
